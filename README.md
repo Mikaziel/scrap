@@ -47,6 +47,9 @@ scrap/
 ├── requirement.txt                   # Dependências Python do projeto
 ├── README.md                         # Documentação do sistema
 ├── .gitignore                        # Regras para ignorar arquivos locais
+├── atalhos/                          # Abertura com dois cliques
+│   ├── Abrir_SCRAP.command           # macOS (Finder)
+│   └── Abrir_SCRAP.bat               # Windows (Explorador de Arquivos)
 ├── interface/                        # Camada de Apresentação (UI em CustomTkinter)
 │   ├── janela_principal.py           # Dashboard principal, cards, threads e diálogos
 │   ├── icones.py                     # Gerador e carregador automático de ícones PNG (Light/Dark)
@@ -90,6 +93,8 @@ git clone https://github.com/Mikaziel/scrap.git
 cd scrap
 ```
 
+Para abrir com dois cliques no macOS ou no Windows, vá direto ao passo 5 depois de clonar ou atualizar o repositório. Os passos 2 e 3 são para quem vai preparar o ambiente pelo terminal.
+
 ### 2. Criar e ativar um ambiente virtual (Recomendado)
 
 **No Linux / macOS:**
@@ -129,7 +134,19 @@ sudo apt-get update && sudo apt-get install -y --no-install-recommends libreoffi
 ```
 
 ### 5. Iniciar a aplicação
-Execute o arquivo principal na raiz do projeto:
+
+**Com dois cliques**
+
+Na pasta `atalhos/` do repositório, dê dois cliques no arquivo do seu sistema.
+
+- **macOS** — No Finder, abra [`Abrir_SCRAP.command`](atalhos/Abrir_SCRAP.command).
+- **Windows** — No Explorador de Arquivos, abra [`Abrir_SCRAP.bat`](atalhos/Abrir_SCRAP.bat).
+
+Os atalhos precisam de Python 3.11 ou superior com Tkinter. Eles criam o ambiente virtual `.venv` se necessário e instalam as dependências de `requirement.txt` quando estiverem faltando. A instalação das dependências requer internet.
+
+**Pelo terminal**
+
+Com o ambiente virtual ativo, execute o arquivo principal na raiz do projeto.
 
 ```bash
 python main.py
